@@ -45,18 +45,20 @@ I have supervised several student thesis projects at Utrecht University (sorted 
 
 
 ###  Talks
-* Outreach, [Gesprekken op Plekken](https://www.uu.nl/nieuws/het-doet-iets-met-mensen-als-de-universiteit-toenadering-zoekt), Utrecht, November 2026
-* Talk, Faculty Day, Faculty of Science, Utrecht University, Utrecht, September 2026
-* Talk, "Shadows of Transparency: Signaling Transparency-Impeding Behavior Using Public Data", EGOV, Athens, Greece, September 2026
-* Talk + Panel Member + Workshop, "Zicht op Openheid", [Open Donderdag XL](https://www.open-overheid.nl/actueel/nieuws/2026/04/21/open-donderdag-xl-de-digitale-transformatie-hoe-het-wel-moet/), Rijksoverheid, The Hague, June 2026
+* Future of Work Congress 2027, March 2027
+* Poster, [ICAI Cross Lab Day](https://icai.ai/event/icai-cross-lab-day/), October 2026 
+* [Gesprekken op Plekken](https://www.uu.nl/nieuws/het-doet-iets-met-mensen-als-de-universiteit-toenadering-zoekt), Utrecht, November 2026
+* Faculty Day, Faculty of Science, Utrecht University, Utrecht, September 2026
+* "Shadows of Transparency: Signaling Transparency-Impeding Behavior Using Public Data", EGOV, Athens, Greece, September 2026
+* Talk, Panel, Workshop "Zicht op Openheid", [Open Donderdag XL](https://www.open-overheid.nl/actueel/nieuws/2026/04/21/open-donderdag-xl-de-digitale-transformatie-hoe-het-wel-moet/), Rijksoverheid, The Hague, June 2026
 * Poster, "AI4WPM", [Utrecht AI Event: Beyond Technology](https://www.uu.nl/agenda/utrecht-ai-event-beyond-technology), TivoliVredenburg, Utrecht, March 2026
-* Talk, [NIG](https://www.nigovernance.nl/)@UU, Utrecht, December 2025
-* Talk, "TAPAS: A Pattern-Based Approach to Assessing Government Transparency", EGOV, Krems an der Donau, Austria, September 2025
+* [NIG](https://www.nigovernance.nl/)@UU, Utrecht, December 2025
+* "TAPAS: A Pattern-Based Approach to Assessing Government Transparency", EGOV, Krems an der Donau, Austria, September 2025
 * Workshop, "AI4WPM", Ministry of Economic Affairs, Utrecht, June 2025
 * Workshop, "TAPAS op tafel: anti-patronen blootleggen voor een transparante informatiehuishouding", [Werkconferentie Open Overheid](https://www.rijksorganisatieodi.nl/actueel/activiteiten/2025/05/21/werkconferentie-open-overheid), Amersfoort, May 2025
-* Talk, Dataweek Tweede Kamer, The Hague, April 2025
-* Talk, "Digitale recepten voor een open overheid", IenE, Ministry of Infrastructure and Water Management, The Hague, March 2025
-* Talk, "Informatiesystemen voor een open overheid", UHasselt, Beleidsinformatica, Hassel, Belgium, June 2024
+* Dataweek Tweede Kamer, The Hague, April 2025
+* IenE, Ministry of Infrastructure and Water Management, The Hague, March 2025
+* UHasselt, Beleidsinformatica, Hassel, Belgium, June 2024
 * Poster, [ODI](https://www.rijksorganisatieodi.nl/)@UU, Utrecht, March 2024
 
 ## Reviews
