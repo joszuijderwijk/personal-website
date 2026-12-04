@@ -45,8 +45,7 @@ I have supervised several student thesis projects at Utrecht University (sorted 
 
 
 ###  Talks
-* Future of Work Congress 2027, March 2027
-* Poster, [ICAI Cross Lab Day](https://icai.ai/event/icai-cross-lab-day/), October 2026 
+* Poster, [ICAI Cross Lab Day](https://icai.ai/event/icai-cross-lab-day/), Utrecht, October 2026 
 * [Gesprekken op Plekken](https://www.uu.nl/nieuws/het-doet-iets-met-mensen-als-de-universiteit-toenadering-zoekt), Utrecht, November 2026
 * Faculty Day, Faculty of Science, Utrecht University, Utrecht, September 2026
 * "Shadows of Transparency: Signaling Transparency-Impeding Behavior Using Public Data", EGOV, Athens, Greece, September 2026
