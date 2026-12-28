@@ -5,8 +5,8 @@ date: 2026-12-26
 description: Een app die laat zien hoeveel van Nederland je echt hebt gezien.
 categories: software
 tags:
-- kaarten
-- nederland
+- maps
+- website
 giscus_comments: true
 thumbnail: assets/img/toerist-thumb.png
 published: true
