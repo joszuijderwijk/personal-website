@@ -7,6 +7,7 @@ categories: software
 tags:
 - maps
 - website
+- dutch
 giscus_comments: true
 thumbnail: assets/img/toerist-thumb.png
 published: true
