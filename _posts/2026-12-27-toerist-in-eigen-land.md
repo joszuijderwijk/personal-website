@@ -12,7 +12,8 @@ thumbnail: assets/img/toerist-thumb.png
 published: true
 ---
 {% include figure.liquid loading="eager" path="assets/img/toerist-header.png" class="img-fluid rounded z-depth-1" %}
-[![Static Badge](https://img.shields.io/badge/github-toeristineigenland-blue?logo=github)](https://github.com/joszuijderwijk/toeristineigenland)
+[![Static Badge](https://img.shields.io/badge/github-toeristineigenland-blue?logo=github)](https://github.com/joszuijderwijk/toeristineigenland) [![Live Demo](https://shields.io)](https://toerist.joszuijderwijk.nl)
+
 
 Nederland is een schitterend land met een grote verscheidenheid aan streken en bijbehorende culturen (en accenten). Dat heb ik tijdens corona eens te meer herontdekt, toen fietstochtjes in de buurt soelaas boden tegen de muren die thuis op je af kwamen. Zelf kom ik uit het "hartsie" van het land, wat het des te makkelijker maakt om met een grotere actieradius land te ontdekken per spoor. En vergis u niet: zelfs de wat minder florissante stukken zijn een bezoekje waard (zie [Treurtrips](https://uitgeverijzoetzuur.nl/treurtrips/)).
 
