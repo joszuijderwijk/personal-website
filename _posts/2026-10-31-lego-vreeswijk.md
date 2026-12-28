@@ -5,8 +5,8 @@ date: 2026-10-31
 description: I released a LEGO MOC for Vreeswijk.
 categories: lego
 tags: 
-- berendblokje
-- webshop
+- traveling
+- dutch
 giscus_comments: true
 thumbnail: assets/img/vw-thumb.png
 published: true
